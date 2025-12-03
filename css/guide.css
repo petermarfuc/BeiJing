@@ -1,0 +1,120 @@
+.main h2{
+    border-bottom: 3px solid darkred;
+    line-height: 50px;
+}
+.main p{
+    text-align: justify;
+}
+.cc{
+    display: flex;
+    justify-content: space-between;
+}
+
+.intro{
+    width: 63%;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: white;
+}
+
+.article{
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.article .img{
+    width: 30%;
+}
+.article .img img{
+    width: 100%;
+    height: 100%;
+}
+.article .content{
+    width: 68%;
+    padding: 2%;
+}
+.article .content h3{
+    color: darkred;
+}
+.tt{
+    padding: 15px 0;
+}
+.tt p{
+    font-size: 15px;
+    line-height: 30px;
+}
+.ii{
+    display: flex;
+    justify-content: space-between;
+}
+.ii p{
+    font-size: 14px;
+}
+
+.travel{
+    width: 35%;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+.col{
+    width: 100%;
+    border-radius: 15px;
+    background-color: white;
+    border: 2px solid whitesmoke;
+}
+.img img{
+    border-radius: 15px;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.text{
+    width: 92%;
+    margin: 15px auto;
+    
+}
+
+.text h3{
+    color: darkred;
+    line-height: 40px;
+}
+.text p{
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.article {
+    transition: transform 0.3s ease;
+}
+
+.article:hover {
+    transform: scale(1.05);
+    backdrop-filter: blur(10px); /* 背景模糊 */
+}
+
+.row {
+    transition: transform 0.3s ease;
+}
+
+.row:hover {
+    transform: scale(1.05);
+    backdrop-filter: blur(10px); /* 背景模糊 */
+}

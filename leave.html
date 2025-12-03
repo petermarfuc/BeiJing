@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeiJing</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/leave.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <div class="header">
+        <div class="logo"><p>BeiJing</p></div>
+        <div class="search">
+            <input type="text" placeholder="SEARCH FOR...">
+            <button>SEARCH</button>
+        </div>
+    </div>
+
+    <div class="nav">
+        <div class="top_menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="travel.html">Travel</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li class="now"><a href="leave.html">Feedback</a></li>
+            </ul>
+        </div>
+        <div class="humberger_menu">
+            <img src="images/hamburger-menu.svg" alt="humberger icon">
+            <ul class="nav_list_hamberger_menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="travel.html">Travel</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li class="now"><a href="leave.html">Feedback</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="banner">
+        <div class="slides">
+            <div class="slide active">
+                <img src="images/banenr1.jpg" alt="Tian An Men">
+                <div class="slide-text">
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="images/banner2.jpg" alt="The Imperial Palace">
+                <div class="slide-text">
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="images/banner3.jpg" alt="Great wall">
+                <div class="slide-text">
+                </div>
+            </div>
+        </div>
+
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <div class="main">
+        <h2>Feedback</h2>
+        <div class="per">
+            <form action="" class="form">
+                <div class="row">
+                    <div class="formone">
+                        <p>Name</p>
+                        <input type="text">
+                    </div>
+                    <div class="formone">
+                        <p>Contact Number</p>
+                        <input type="text">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="formper">
+                        <p>Feedback Topic</p>
+                        <select>
+                            <option value="" selected hidden>Select</option>
+                            <option>Tourism Tips</option>
+                            <option>Complaint Feedback</option>
+                            <option>Service Experience</option>
+                            <option>Facility Suggestions</option>
+                            <option>Lost & Found</option>
+                            <option>Website/App Issues</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Added Five Different Types of Input Controls -->
+                <div class="row">
+                    <div class="formper">
+                        <p>1. Satisfaction Level</p>
+                        <label><input type="radio" name="satisfaction" value="good"> Good</label>
+                        <label><input type="radio" name="satisfaction" value="average"> Average</label>
+                        <label><input type="radio" name="satisfaction" value="bad"> Bad</label>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="formper">
+                        <p>2. Facilities Used</p>
+                        <label><input type="checkbox" value="toilet"> Toilet</label>
+                        <label><input type="checkbox" value="wifi"> WiFi</label>
+                        <label><input type="checkbox" value="parking"> Parking</label>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="formper">
+                        <p>3. Visit Date</p>
+                        <input type="date">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="formper">
+                        <p>4. Upload Image</p>
+                        <input type="file">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="formper">
+                        <p>5. Rating</p>
+                        <input type="range" min="1" max="10">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="formper">
+                        <p>Feedback Content</p>
+                        <textarea placeholder="Feedback Content"></textarea>
+                    </div>
+                </div>
+
+                <input class="button" type="submit" value="Submit">
+            </form>
+
+            <div class="img"><img src="images/about.jpg"></div>
+        </div>
+    </div>
+
+    <div class="footer"><p>&copy; Beijing tourism</p></div>
+    <script src="js/script.js"></script>
+</body>
+</html>

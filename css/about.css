@@ -1,0 +1,73 @@
+.main h2{
+    color: white;
+    background-color: darkred;
+    padding: 10px 0 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.main p{
+    text-align: justify;
+}
+.one{
+    display: flex;
+    justify-content: space-between;
+}
+.one .img{
+    width: 48%;
+}
+
+.main .one .img{
+    transition: transform 0.3s ease;
+}
+
+.main .one .img:hover {
+    transform: scale(1.05);
+    backdrop-filter: blur(10px); /* 背景模糊 */
+}
+
+.imgper{
+    transition: transform 0.3s ease;
+}
+
+.imgper:hover {
+    transform: scale(1.05);
+    backdrop-filter: blur(10px); /* 背景模糊 */
+}
+
+.one .img img{
+    width: 100%;
+    border-radius: 15px;
+}
+.one .text{
+    width: 49%;
+}
+
+.one .text p{
+    line-height: 38px;
+    font-size: 16px;
+}
+.two{
+    padding: 20px 0;
+}
+.two .text p{
+    line-height: 38px;
+    font-size: 16px;
+}
+.two .img{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+.two .img p{
+    text-align: center;
+}
+.two .imgper{
+    width: 31%;
+    text-align: center;
+}
+.two .imgper img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover; /* Fixed width and height, fills the container, may crop some edges */
+    border-radius: 15px;
+}

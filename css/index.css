@@ -1,0 +1,118 @@
+.one{
+    display: flex;
+    justify-content: space-between;  /* no space on sides: item1-space-item2-space-item3*/
+}
+.main p{
+    text-align: justify;
+}
+.one .img{
+    width: 48%;
+}
+
+.one .img img{
+    width: 100%;
+    border-radius: 15px;
+}
+.one .text{
+    width: 48%;
+}
+.one h2{
+    color: darkred;
+    padding-left: 20px;
+    border-left: 4px solid darkred;
+    margin: 20px 0;
+}
+.one .text p{
+    line-height: 38px;
+    font-size: 16px;
+}
+.onebutton{
+    margin-top: 0px;
+}
+.onebutton button{
+    width: 120px;
+    height: 45px;
+}
+
+.two{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px 0;
+}
+
+.two .text{
+    width: 98%;
+}
+.two h2{
+    color: darkred;
+    padding-left: 20px;
+    border-left: 4px solid darkred;
+    margin: 20px 0;
+}
+.two .text p{
+    line-height: 38px;
+    font-size: 16px;
+}
+.two .img{
+    width: 98%;
+}
+.two .imgrow{
+    padding-bottom: 20px;
+}
+.two .imgrow .imgper{
+    width: 98%;
+    height: 200px;
+    position: relative;
+    margin-bottom: 5px;
+}
+.two .imgrow .imgper img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.two .imgrow .imgper h4{
+    width: 100%;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: black;
+    color: white;
+    line-height: 45px;
+}
+
+.mv video{
+    width: 100%;
+}
+
+.mv h2{
+    color: darkred;
+    padding-left: 20px;
+    border-left: 4px solid darkred;
+    margin: 20px 0;
+    width: 500px;
+}
+
+.img {
+    transition: transform 0.3s ease;
+}
+
+.img:hover {
+    transform: scale(1.05);
+    backdrop-filter: blur(10px); /* 背景模糊 */
+}
+
+.imgper {
+    transition: transform 0.3s ease;
+}
+
+.imgper:hover {
+    transform: scale(1.05);
+    backdrop-filter: blur(10px); /* 背景模糊 */
+}
+
+.imgrow{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
